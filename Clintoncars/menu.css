@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+/*Navbar container*/
+nav {
+    background: bisque;
+    padding: 10px;
+
+}
+
+/*Link inside the menu*/
+nav a {
+    display:black;
+    color: aqua;
+    text-decoration: none;
+    padding:10px;
+
+}
+
+nav a :hover {
+    background: gray;
+
+}
+
+/*button style*/
+button {
+    background: bisque;
+    color:azure;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 10px;
+
+}
+/*collapstible menu (hidden by default) */
+#menu {
+    display: none;
+
+}
+
+/* show menu when "show" class is added*/
+#menu.show {
+    display:block;
+
+}

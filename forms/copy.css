@@ -1,0 +1,78 @@
+body {
+    font-family: 'Segoe UI', Tahoma;
+    background-color: rgb(255, 255, 255);
+    margin: 0;
+    padding: 5px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+}
+
+h1 {
+    color: aqua;
+    margin-bottom:20px;
+}
+
+form {
+    background:hotpink;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow:0,2px 10px bisque(0,0,0,0.1);
+    width:100%;
+    max-width: 50rem;
+    display:flex;
+    flex-direction:column;
+
+}
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    margin-top:15px;
+    color: azure;
+
+}
+input[type="text"],
+input[type="email"],
+textarea {
+    padding:10px 12px;
+    border:1.8px saddlebrown;
+    border-radius:5px;
+    font-size:1rem;
+    resize:vertical;
+    transition:border-color .3s ease;
+
+}
+input[type="text"],
+input[type="email"],
+textarea {
+    outline:none;
+    border-color: aliceblue;
+    box-shadow:0 0 5px burlywood(58,134,255,0.5);
+
+}
+textarea {
+    min-height:100px;
+
+}
+button {
+    margin-top:25px;
+    padding:12px;
+    border:none;
+    background-color: beige;
+    color: bisque;
+    font-weight:1 rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color .3s ease;
+
+}
+button:hover {
+    background-color: aliceblue;
+
+}
+::placeholder {
+    color:beige;
+    opacity: 1;
+
+}
